@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hola Fashion</title>
+  <link rel="stylesheet" href="css/iz.css" />
+ 
+</head>
+<body>
+
+  <!-- ШАПКА -->
+  <header class="header">
+    <div class="container header__inner">
+      <a href="/" class="header__logo">Hola Fashion</a>
+
+      <nav class="nav" aria-label="Основная навигация">
+        <ul class="nav__list">
+          <li class="nav__item"><a href="#hero"     class="nav__link">Главная</a></li>
+          <li class="nav__item"><a href="#product"  class="nav__link">Продукт</a></li>
+          <li class="nav__item"><a href="#services" class="nav__link">Услуги</a></li>
+          <li class="nav__item"><a href="#blog"     class="nav__link">Блог</a></li>
+          <li class="nav__item"><a href="#contact"  class="nav__link">Связаться с нами</a></li>
+        </ul>
+      </nav>
+
+      <button class="burger" aria-label="Открыть меню" aria-expanded="false">
+        <span class="burger__line"></span>
+        <span class="burger__line"></span>
+        <span class="burger__line"></span>
+      </button>
+    </div>
+  </header>
+
+  <h1 class="visually-hidden">Hola Fashion — универсальное решение для вашей одежды</h1>
+
+  <main>
+
+    <!-- HERO -->
+    <section class="hero" id="hero">
+      <div class="container hero__inner">
+        <div class="hero__image-wrap">
+          <img
+            src="img/4085d003dc7e461dcdbe3e6586f4dcf4f6eef43e (1).png"
+            alt="Модель в белой футболке"
+            class="hero__img"
+          />
+        </div>
+        <div class="hero__content">
+          <h2 class="hero__title">Универсальное решение для ваших потребностей в одежде</h2>
+          <p class="hero__text">Всё, что нужно для поиска идеальной одежды, — в Hola Fashion. Мы предлагаем одежду от ведущих брендов.</p>
+          <div class="hero__form">
+            <input type="email" class="hero__input" placeholder="Эл. почта" aria-label="Эл. почта" />
+            <button class="btn btn--dark">Купить сейчас</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ПРОДУКТ -->
+    <section class="product" id="product">
+      <div class="container">
+        <p class="section-label">ПРОДУКТ</p>
+        <h2 class="section-title">Hola Fashion — новейшие дизайнеры, самые низкие цены</h2>
+
+        <div class="slider">
+          <button class="slider__btn slider__btn--prev" aria-label="Предыдущий слайд">&#8592;</button>
+          <div class="slider__track-wrap">
+            <div class="slider__track" id="sliderTrack">
+              <div class="slider__slide">
+                <img src="img/64135b702bd4b343420ad3e5d57cf3fb9d0d2127.png" alt="Уличный стиль" class="slider__img" />
+              </div>
+            </div>
+          </div>
+          <button class="slider__btn slider__btn--next" aria-label="Следующий слайд">&#8594;</button>
+        </div>
+        <p class="slider__caption">Самые известные блогеры уличного стиля в мире</p>
+      </div>
+    </section>
+
+    <!-- УСЛУГИ -->
+    <section class="services" id="services">
+      <div class="container">
+        <p class="section-label">УСЛУГИ</p>
+        <h2 class="section-title section-title--accent">Hola Fashion — одежда из высококачественного хлопка</h2>
+
+        <div class="services__grid">
+          <article class="service-card">
+            <div class="service-card__img-wrap">
+              <img src="img/c011b1c4bd5b7a61fe0eae15b9a460df65c62d74.jpg" alt="Лучшая одежда" class="service-card__img" />
+            </div>
+            <div class="service-card__body service-card__body--light">
+              <p class="service-card__text">Покупайте лучшую и самую актуальную одежду</p>
+            </div>
+          </article>
+
+          <article class="service-card service-card--featured">
+            <div class="service-card__img-wrap">
+              <img src="img/34b889c2855e0fdfb0d3703dd7b977f56f576c7e.jpg" alt="Одежда для всех" class="service-card__img" />
+            </div>
+            <div class="service-card__body service-card__body--dark">
+              <p class="service-card__text">Одежда для мужчин и женщин</p>
+            </div>
+          </article>
+
+          <article class="service-card">
+            <div class="service-card__img-wrap">
+              <img src="img/a93d66fb3e464a2fb2b9ad8fff328f2d00a4aec3.jpg" alt="Популярная мода" class="service-card__img" />
+            </div>
+            <div class="service-card__body service-card__body--light">
+              <p class="service-card__text">Самые модные и популярные новинки</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- БЛОГ -->
+    <section class="blog" id="blog">
+      <div class="container">
+        <p class="section-label-1">БЛОГ</p>
+        <h2 class="section-title-1">Hola Fashion — новейшие дизайнеры, самые низкие цены</h2>
+
+        <div class="blog__grid">
+          <article class="blog-card">
+            <img src="img/2f87138e17d68c09a61480c2fbcfc821fe673d90.jpg" alt="Женщина за покупками" class="blog-card__img" width="80" height="80" />
+            <p class="blog-card__title">Эта рубашка сэкономит вам 40$ при следующей покупке онлайн</p>
+          </article>
+
+          <article class="blog-card">
+            <img src="img/01f88404ac1e0f49a578c9b16366111880869f0a.jpg" alt="Мужчина в костюме" class="blog-card__img" width="80" height="80" />
+            <p class="blog-card__title">История Hola Fashion: движение за хлопок</p>
+          </article>
+
+          <article class="blog-card">
+            <img src="img/0b4fae502e00bc5c9978c1f9f12ac6c7fbd8db98.jpg" alt="Мода в Мадриде" class="blog-card__img" width="80" height="80" />
+            <p class="blog-card__title">Что носить в Мадриде: 8 образов, которые сделают вас местным</p>
+          </article>
+
+          <article class="blog-card">
+            <img src="img/38d0388cd4bb20a7e781eaeb694f68d0fda9b81e.jpg" alt="Гид по костюмам" class="blog-card__img" width="80" height="80" />
+            <p class="blog-card__title">Руководство по выбору костюма: всё, что нужно знать</p>
+          </article>
+
+          <article class="blog-card">
+            <img src="img/0fa02ef5c3102f4aa8b0e37c6f24a340e478bfcf.jpg" alt="Социальное влияние" class="blog-card__img" width="80" height="80" />
+            <p class="blog-card__title">Как сделать социальное влияние через свой бизнес</p>
+          </article>
+
+          <article class="blog-card">
+            <img src="img/e64820919bd7260cc3872bcfe9a3318e991e4552.jpg" alt="Блогеры уличного стиля" class="blog-card__img" width="80" height="80" />
+            <p class="blog-card__title">Самые известные блогеры уличного стиля в мире</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- СВЯЗАТЬСЯ С НАМИ -->
+    <section class="contact" id="contact">
+      <div class="container">
+        <p class="section-label">СВЯЗАТЬСЯ С НАМИ</p>
+      </div>
+      <div class="contact__band">
+        <h2 class="contact__title">Не стесняйтесь связаться с нами</h2>
+        <div class="container contact__inner">
+          <div class="contact__image-wrap">
+            <img
+              src="img/6dd84504dff4be54e1c3d66253f00fa1a4a5f886 (1).png"
+              alt="Сложенная одежда на стуле"
+              class="contact__img"
+            />
+          </div>
+          
+          <div class="contact__form-wrap">
+            
+            <div class="contact__form">
+              <div class="contact__row">
+                <input type="text"  class="contact__input" placeholder="Имя"      aria-label="Имя"      />
+                <input type="text"  class="contact__input" placeholder="Фамилия"  aria-label="Фамилия"  />
+              </div>
+              <input type="email"   class="contact__input contact__input--full" placeholder="Эл. почта" aria-label="Эл. почта" />
+              <input type="text"    class="contact__input contact__input--full" placeholder="Тема"       aria-label="Тема"       />
+              <button class="btn btn--accent">Отправить сообщение</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ПОДВАЛ -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      
+    </div>
+  </footer>
+
+  <script src="js/iz.js"></script>
+</body>
+</html>
