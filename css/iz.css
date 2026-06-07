@@ -3,8 +3,7 @@
   box-sizing: border-box;
   margin: 0;
   padding: 0;
-  max-width: 1440px;
-  max-height: 5120px;
+
 }
 html {
   scroll-behavior: smooth;
@@ -190,7 +189,7 @@ ul {
 }
 /* HERO */
 .hero {
-  padding: 60px 0 0;
+  padding: 60px 0 0px;
   background: #ffffff;
 }
 .hero__inner {
@@ -201,8 +200,10 @@ ul {
 .hero__image-wrap {
   flex-shrink: 0;
   width: 340px;
-  height: 350px;
   overflow: hidden;
+}
+.hero__content{
+  padding: 60px 0 70px;
 }
 .hero__img {
   width: 100%;
